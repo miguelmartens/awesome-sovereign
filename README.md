@@ -65,6 +65,7 @@ If it increases **digital autonomy** (technical, operational, legal), it likely 
 
 > Listing is alphabetical. Inclusion ≠ endorsement. Prefer providers with EU HQ, EU ops, and strong data-sovereignty postures.
 
+- **Alplink** – Managed Odoo, Matomo and WordPress hosting at Hetzner in Germany or Finland: <https://alplink.eu/>
 - **Exoscale** – <https://www.exoscale.com/>
 - **Hetzner** – <https://www.hetzner.com/>
 - **IONOS Cloud** – <https://cloud.ionos.com/>
